@@ -1,0 +1,8 @@
+# Temporários locais (rascunhos de issue, cópias)
+/.tmp
+
+# Instruções locais do Claude Code (só "@AGENTS.md")
+CLAUDE.md
+
+# Worktrees de tarefas (git worktree add .worktrees/<NN>-<slug>)
+/.worktrees
