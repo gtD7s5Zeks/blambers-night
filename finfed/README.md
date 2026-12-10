@@ -3,7 +3,7 @@
 - **Status:** ideia
 - **Responsáveis:** maltarolo (autor da ideia)
 - **Participantes:** adriano
-- **Atualizado em:** 2026-12-07
+- **Atualizado em:** 2026-12-09
 
 Uma camada **federada de microtransações via Pix** (R$ 0,01 a R$ 0,99), com contabilidade
 distribuída e anonimato para quem usa. Serviria para duas coisas: barrar bots em comunidades
@@ -76,6 +76,11 @@ distribuição e sustento para ferramentas assim.
   - o modelo dele "está longe do que eu vislumbrei";
   - "nome social" é um nome ruim para uma especificação, porque conflita com o direito ao nome
     social das pessoas trans (apontado pela Isadora).
+
+## Discussões
+
+- [discussoes-2026-12-09.md](discussoes-2026-12-09.md): crescimento federado, posse de
+  identidade, fricções do XMPP, compliance e Pix (grupo eff@canais.voz.social.br).
 
 ## Perguntas em aberto
 
